@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-simple-task-manager/static/css/main.e0a60a27.css",
+    "main.js": "/react-simple-task-manager/static/js/main.dab76f6e.js",
+    "static/js/453.9f3b8457.chunk.js": "/react-simple-task-manager/static/js/453.9f3b8457.chunk.js",
+    "index.html": "/react-simple-task-manager/index.html",
+    "main.e0a60a27.css.map": "/react-simple-task-manager/static/css/main.e0a60a27.css.map",
+    "main.dab76f6e.js.map": "/react-simple-task-manager/static/js/main.dab76f6e.js.map",
+    "453.9f3b8457.chunk.js.map": "/react-simple-task-manager/static/js/453.9f3b8457.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e0a60a27.css",
+    "static/js/main.dab76f6e.js"
+  ]
+}
